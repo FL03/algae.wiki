@@ -1,8 +1,12 @@
 Algae implements a complete framework for working with and creating custom graph-related data-structures. These efforts are generally split between a directed and undirected instance of a graph, using a trait to describe common behaviors.
 
-# Directed
+## Graphs
 
-# Undirected
+A graph is a non-linear data-structure created from a collection of nodes paired together to form edges that store an optional edge value.
+
+### Directed
+
+### Undirected
 
 # Algorithms
 
